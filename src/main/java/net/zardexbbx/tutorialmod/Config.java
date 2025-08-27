@@ -1,4 +1,4 @@
-package net.zardexbbx.testmod;
+package net.zardexbbx.tutorialmod;
 
 import java.util.List;
 

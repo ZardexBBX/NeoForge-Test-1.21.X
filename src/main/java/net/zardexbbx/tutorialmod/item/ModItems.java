@@ -1,10 +1,10 @@
-package net.zardexbbx.testmod.item;
+package net.zardexbbx.tutorialmod.item;
 
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.zardexbbx.testmod.TestMod;
+import net.zardexbbx.tutorialmod.TestMod;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TestMod.MOD_ID);

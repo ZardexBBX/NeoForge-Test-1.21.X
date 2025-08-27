@@ -1,7 +1,7 @@
-package net.zardexbbx.testmod;
+package net.zardexbbx.tutorialmod;
 
 import net.minecraft.world.item.CreativeModeTabs;
-import net.zardexbbx.testmod.item.ModItems;
+import net.zardexbbx.tutorialmod.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
